@@ -1,0 +1,6 @@
+name=input("Your Name is:-")
+age=input("Your Age is:-")
+roll=input("Your Roll No.:-")
+print("Welcome",name)
+print("Age is :-",age)
+print("Roll No. is:-",roll)
